@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "nse-bhavcopy": {
+      "type": "sse",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    "nse-market": {
+      "type": "sse",
+      "url": "https://mcp.nseindia.in/cmmkt/mcp"
+    }
+  }
+}
